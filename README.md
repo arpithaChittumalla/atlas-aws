@@ -1,6 +1,12 @@
 <div align="center">
-
+# 122862904700.dkr.ecr.eu-north-1.amazonaws.com/atlas 
+# Instance id i-0e19a6f759c0e997d
 # Atlas Enterprise AI
+#Sudo apt update sudo systemctl enable --no docker
+systemctl: option '--no' is ambiguous; possibilities: '--no-block' '--no-legend' '--no-pager' '--no-wall' '--no-warn' '--no-reload' '--no-ask-password' '--now'
+ubuntu@ip-172-31-42-188:~$ sudo systemctl enable --now docker
+ubuntu@ip-172-31-42-188:~$ sudo usermod -aG docker ubuntu
+ubuntu@ip-172-31-42-188:~$ newgrp docker
 
 ### Enterprise Knowledge Assistant with RAG, LangGraph, AWS Bedrock, and Automated AWS Deployment
 
@@ -10,7 +16,7 @@
 
 </div>
 
----
+---  
 
 ## Overview
 
